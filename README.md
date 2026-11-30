@@ -13,5 +13,6 @@
 
 ## Screenshots / Demos
 ![Dashboard Preview](https://github.com/shreyxs004/Quick-Commerce/blob/main/Overview.png)
+![](https://github.com/shreyxs004/Quick-Commerce/blob/main/Delivery.png)
 
 
