@@ -2,9 +2,9 @@
  End-to-end Quick Commerce analytics project analyzing quick commerce orders, delivery efficiency, customer satisfaction and discount impact using Python, SQL, and Power BI.
  
 # Tools & Workflow
- Python (pandas) : Data cleaning, handling missing values , exploratory analysis
- SQL : business queries for revenue, delivery SLAs, and discount lift 
- Power BI : 4-page interactive dashboard (overview, delivery, customers, discount) 
+ **Python (pandas) :** Data cleaning, handling missing values , exploratory analysis.
+ **SQL :** business queries for revenue, delivery SLAs, and discount lift 
+ **Power BI :** 4-page interactive dashboard (overview, delivery, customers, discount) 
  
 ## Key Insights
 - **Fastest Delivery Efficiency:** **Zepto** leads at **1.24 min/km** (9.57 min avg delivery), while **Blinkit** balances fast delivery (1.94 min/km) with the highest customer rating (**3.56**).
