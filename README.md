@@ -11,4 +11,7 @@
 - **Discount Lift:** Discounted orders (40.1% of volume) achieve a **49.5% higher AOV** (₹713.19 vs. ₹476.93) and generate **50% of total revenue** (₹285.91M).
 - **Top Revenue Markets:** **Gurgaon** (₹54.96M), **Noida** (₹54.02M), and **Delhi** (₹48.00M) lead revenue—Delhi NCR alone contributes **27.5%** of total sales, driven by higher AOV rather than order volume.
 
+## Screenshots / Demos
+![Dashboard Preview](https://github.com/shreyxs004/Quick-Commerce/blob/main/Overview.png)
+
 
