@@ -12,9 +12,17 @@
 - **Top Revenue Markets:** **Gurgaon** (₹54.96M), **Noida** (₹54.02M), and **Delhi** (₹48.00M) lead revenue—Delhi NCR alone contributes **27.5%** of total sales, driven by higher AOV rather than order volume.
 
 ## Screenshots / Demos
-![Overview](https://github.com/shreyxs004/Quick-Commerce/blob/main/Overview.png)
-![Delivery](https://github.com/shreyxs004/Quick-Commerce/blob/main/Delivery.png)
-![Customer](https://github.com/shreyxs004/Quick-Commerce/blob/main/Customer.png)
-![Discount](https://github.com/shreyxs004/Quick-Commerce/blob/main/Discount.png)
+
+### Page 1:Overview
+![Overview](https://github.com/shreyxs004/Quick-Commerce/blob/main/power_bi/Overview.png)
+
+### Page 2:Delivery
+![Delivery](https://github.com/shreyxs004/Quick-Commerce/blob/main/power_bi/Delivery.png)
+
+### Page 3:Customer
+![Customer](https://github.com/shreyxs004/Quick-Commerce/blob/main/power_bi/Customer.png)
+
+### Page 4:Discount
+![Discount](https://github.com/shreyxs004/Quick-Commerce/blob/main/power_bi/Discount.png)
 
 
